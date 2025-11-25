@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anish Kumar — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <meta name="description" content="Portfolio of Anish Kumar — Developer, Designer, Problem Solver." />
+  <style>
+    :root{
+      --bg:#0f1724; /* deep navy */
+      --card:#0b1220;
+      --muted:#94a3b8;
+      --accent:#7c3aed; /* purple */
+      --glass: rgba(255,255,255,0.03);
+      --radius:14px;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;color:#e6eef8;background:linear-gradient(180deg,var(--bg),#071025);-webkit-font-smoothing:antialiased}
+    a{color:inherit}
+    .container{max-width:1100px;margin:36px auto;padding:28px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .avatar{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#06b6d4);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px}
+    nav{display:flex;gap:12px;align-items:center}
+    nav a{padding:8px 12px;border-radius:10px;font-weight:600;color:var(--muted);text-decoration:none}
+    nav a:hover{background:var(--glass);color:var(--accent)}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;margin-top:26px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:var(--radius);padding:22px;box-shadow:0 6px 30px rgba(2,6,23,0.6)}
+    h1{margin:0;font-size:34px}
+    p.lead{color:var(--muted);margin-top:10px;font-size:15px}
+
+    .profile-photo{width:100%;height:100%;max-height:360px;border-radius:12px;object-fit:cover;display:block}
+
+    /* Skills / Projects */
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+    .skill{padding:12px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(0,0,0,0.02));text-align:center}
+    .skill h4{margin:8px 0 4px}
+    .projects{display:flex;flex-direction:column;gap:12px}
+    .project{display:flex;gap:12px;align-items:center}
+    .project .meta{font-size:13px;color:var(--muted)}
+
+    footer{margin-top:30px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* Contact */
+    .contact-form{display:flex;flex-direction:column;gap:10px}
+    input,textarea{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:12px;border-radius:10px;color:#e6eef8}
+    button.primary{background:linear-gradient(90deg,var(--accent),#06b6d4);border:none;padding:12px 16px;border-radius:10px;color:white;font-weight:700;cursor:pointer}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .grid-3{grid-template-columns:repeat(2,1fr)}
+      nav{display:none}
+    }
+    @media (max-width:520px){
+      .grid-3{grid-template-columns:1fr}
+      .avatar{width:52px;height:52px}
+      h1{font-size:26px}
+    }
+
+    /* small utilities */
+    .row{display:flex;gap:10px;align-items:center}
+    .tag{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:999px;font-weight:600}
+    .social a{margin-right:8px;text-decoration:none;color:var(--muted)}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">AK</div>
+        <div>
+          <div style="font-weight:800">Anish Kumar</div>
+          <div style="color:var(--muted);font-size:13px">Full‑stack Developer • AI Enthusiast • Problem Solver</div>
+        </div>
+      </div>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <section class="card">
+        <h1>Hello — I’m Anish Kumar</h1>
+        <p class="lead">I build web apps and AI-powered tools that people enjoy using. I specialise in building secure backends, delightful frontends, and reliable infrastructure.</p>
+
+        <div style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+          <a class="tag" href="#projects">Featured projects</a>
+          <a class="tag" href="#contact">Hire me</a>
+          <a class="tag" href="#skills">Skills</a>
+        </div>
+
+        <h3 style="margin-top:22px">What I do</h3>
+        <div class="grid-3">
+          <div class="skill card">
+            <div style="font-size:22px">Web Development</div>
+            <div class="meta" style="color:var(--muted);font-size:13px">React, Next.js, Flask, Django</div>
+          </div>
+          <div class="skill card">
+            <div style="font-size:22px">Machine Learning</div>
+            <div class="meta" style="color:var(--muted);font-size:13px">PyTorch, TensorFlow, Scikit‑learn</div>
+          </div>
+          <div class="skill card">
+            <div style="font-size:22px">Cloud & DevOps</div>
+            <div class="meta" style="color:var(--muted);font-size:13px">AWS, Docker, Kubernetes, CI/CD</div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:18px">Quick links</h3>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="tag" href="#">Download Resume</a>
+          <a class="tag" href="#">GitHub</a>
+          <a class="tag" href="#">LinkedIn</a>
+        </div>
+
+      </section>
+
+      <aside class="card">
+        <!-- Replace the src with your photo or illustration -->
+        <img class="profile-photo" src="https://images.unsplash.com/photo-1545420336-8b2f0b8daac2?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Profile photo">
+
+        <div style="margin-top:12px">
+          <div style="font-weight:700">Contact</div>
+          <div class="meta" style="margin-top:6px">📍 India • ✉️ <a href="mailto:anish@example.com">anish@example.com</a></div>
+        </div>
+
+        <div style="margin-top:14px">
+          <div style="font-weight:700">Social</div>
+          <div class="social" style="margin-top:8px">
+            <a href="#" aria-label="Github">GitHub</a>
+            <a href="#" aria-label="LinkedIn">LinkedIn</a>
+            <a href="#" aria-label="Twitter">Twitter</a>
+          </div>
+        </div>
+
+      </aside>
+
+    </main>
+
+    <section id="projects" class="card" style="margin-top:20px">
+      <h2 style="margin:0 0 10px 0">Projects</h2>
+      <div class="projects">
+        <div class="project card">
+          <div style="flex:1">
+            <div style="font-weight:800">Bring Back Memories</div>
+            <div class="meta">Cross-platform face recognition app — React Native, Firebase, ML model for face matching</div>
+          </div>
+          <div style="min-width:120px;text-align:right"><a class="tag" href="#">Live</a> <a class="tag" href="#">Source</a></div>
+        </div>
+
+        <div class="project card">
+          <div style="flex:1">
+            <div style="font-weight:800">Course Recommender</div>
+            <div class="meta">AI-based course recommendation engine with Flask backend and SageMaker models</div>
+          </div>
+          <div style="min-width:120px;text-align:right"><a class="tag" href="#">Demo</a> <a class="tag" href="#">Source</a></div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="skills" class="card" style="margin-top:18px">
+      <h2 style="margin:0 0 10px 0">Skills & Tools</h2>
+      <div style="display:flex;flex-wrap:wrap;gap:8px">
+        <!-- Add or remove skill tags as needed -->
+        <div class="tag">JavaScript</div>
+        <div class="tag">Python</div>
+        <div class="tag">React</div>
+        <div class="tag">Next.js</div>
+        <div class="tag">Flask</div>
+        <div class="tag">Docker</div>
+        <div class="tag">AWS</div>
+        <div class="tag">PyTorch</div>
+      </div>
+    </section>
+
+    <section id="contact" class="card" style="margin-top:18px">
+      <h2 style="margin:0 0 10px 0">Contact</h2>
+      <p class="meta" style="color:var(--muted)">Want to work together or have a question? Send a message — or email me directly.</p>
+
+      <form class="contact-form" onsubmit="handleContact(event)">
+        <input id="name" placeholder="Your name" required />
+        <input id="email" type="email" placeholder="Your email" required />
+        <textarea id="message" rows="4" placeholder="Message" required></textarea>
+        <div style="display:flex;gap:10px">
+          <button type="submit" class="primary">Send message</button>
+          <a class="tag" href="mailto:anish@example.com?subject=Hi%20Anish">Email directly</a>
+        </div>
+      </form>
+
+      <script>
+        function handleContact(e){
+          e.preventDefault();
+          const name = document.getElementById('name').value.trim();
+          const email = document.getElementById('email').value.trim();
+          const message = document.getElementById('message').value.trim();
+          if(!name||!email||!message) return alert('Please fill all fields');
+          // NOTE: This demo uses mailto for simplicity. Replace with your backend endpoint.
+          const mailto = `mailto:anish@example.com?subject=${encodeURIComponent('Contact from '+name)}&body=${encodeURIComponent(message+'\n\nFrom: '+name+' <'+email+'>')}`;
+          window.location.href = mailto;
+        }
+      </script>
+
+    </section>
+
+    <footer>
+      <div>Made with ❤️ • Anish Kumar</div>
+      <div style="margin-top:8px;color:var(--muted)">Replace placeholders (email, links, images) with your real data.</div>
+    </footer>
+
+  </div>
+</body>
+</html>
